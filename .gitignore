@@ -1,0 +1,47 @@
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Virtual environments
+venv/
+env/
+ENV/
+.venv
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Jupyter Notebook
+.ipynb_checkpoints/
+
+
+# Data and models
+*.pkl
+*.h5
+*.pt
+*.pth
+*.zip
+data/
+models/
+logs/
+
+# Environment variables
+.env
+.env.local
+
+# Dependencies
+*.egg-info/
+dist/
+build/
+
+# Temporary files
+*.tmp
+*.log
